@@ -11,7 +11,7 @@ export const metadata = {
   match: ["*://genius.com/*"],
   namespace: ["http://tampermonkey.net/"],
   icon: [
-    "https://yossy17.github.io/genius-lyrics-copy/images/icons/icon-48.webp",
+    "https://github.com/yossy17/genius-lyrics-copy/raw/master/images/icons/icon-128.webp",
   ],
   license: "MIT",
 };
