@@ -1,12 +1,12 @@
 // ==UserScript==
 // @name Genius Lyrics Copy
-// @name:jp Genius Lyrics Copy
+// @name:ja Genius Lyrics Copy
 // @description Add a lyrics copy button to Genius
-// @description:jp Geniusに歌詞コピーボタンを追加します
+// @description:ja Geniusに歌詞コピーボタンを追加します
 // @author Yos_sy
  // @match *://genius.com/*
 // @namespace http://tampermonkey.net/
-// @icon https://yossy17.github.io/genius-lyrics-copy/images/icons/icon-48.webp
+// @icon https://github.com/yossy17/genius-lyrics-copy/raw/master/images/icons/icon-128.webp
 // @license MIT
  // @version 1.0.0
  // @updateURL https://github.com/yossy17/genius-lyrics-copy/raw/master/dist/userscript.user.js

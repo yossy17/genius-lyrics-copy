@@ -1,11 +1,11 @@
 export const metadata = {
   name: {
     en: "Genius Lyrics Copy",
-    jp: "Genius Lyrics Copy",
+    ja: "Genius Lyrics Copy",
   },
   description: {
     en: "Add a lyrics copy button to Genius",
-    jp: "Geniusに歌詞コピーボタンを追加します",
+    ja: "Geniusに歌詞コピーボタンを追加します",
   },
   author: "Yos_sy",
   match: ["*://genius.com/*"],
